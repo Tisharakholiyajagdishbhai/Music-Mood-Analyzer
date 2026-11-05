@@ -13,7 +13,7 @@
 
 ---
 
-## 📌 About the Project
+## 📌About the Project
 
 Ever wonder what mood your favorite song actually conveys? This AI-powered app analyzes song lyrics using **Groq's LLaMA model** to detect the emotional tone and suggests 5 similar songs that match that vibe — complete with direct Spotify search links.
 
